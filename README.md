@@ -1,6 +1,6 @@
 # Low-Voltage Diagnostics & Structured Cabling Lab
 
-**Status:** In Progress — Phase 1 Schematic Complete / Phase 2 Active  
+**Status:** In Progress — Phase 1 Complete / Phase 2 Active  
 **Focus:** Electronic testing equipment, structured cabling (Cat6), access control schematics, and field verification for commercial physical security systems.
 
 ## Objective
@@ -22,10 +22,10 @@ Point-to-point single-door commercial access control diagram illustrating a **12
 
 ## Lab Checklist
 
-### Phase 1: Blueprints & Field Documentation
+### Phase 1: Blueprints & Field Documentation (Complete)
 - [x] Define lab scope, bill of materials, and testing workflow
 - [x] Draw point-to-point access control wiring diagram (12V PSU, FACP fire drop, panel relay, card reader, REX button, fail-safe maglock, MC-38 door contact)
-- [ ] Upload Contractor Verification Checklist and finalize testing logs
+- [x] Upload [Contractor Verification Checklist](logs/contractor_verification_checklist.md) and [Fault Troubleshooting Playbook](logs/fault_troubleshooting_playbook.md)
 
 ### Phase 2: Digital Multimeter Diagnostics (In Progress)
 - [ ] Measure and log DC voltage readings (1.5V, 9V, and 12V low-voltage sources)
@@ -49,8 +49,8 @@ Point-to-point single-door commercial access control diagram illustrating a **12
 | **Documentation** | draw.io (Schematics), Markdown Test Logs |
 
 ## Repository Structure
-- `diagrams/` — Access control point-to-point schematic (`01_access_control_door_wiring.png`) and T568B pinout reference
-- `logs/` — Multimeter voltage/continuity log sheets and contractor verification checklist
+- `diagrams/` — Access control point-to-point schematic ([01_access_control_door_wiring.png](diagrams/01_access_control_door_wiring.png)) and T568B pinout reference *(planned)*
+- `logs/` — [Contractor Verification Checklist](logs/contractor_verification_checklist.md), [Fault Troubleshooting Playbook](logs/fault_troubleshooting_playbook.md), and multimeter test logs *(upcoming)*
 - `photos/` — Verification photos of meter readings, terminations, and cable tester results
 
 *Repository is actively updated as each phase is completed.*
