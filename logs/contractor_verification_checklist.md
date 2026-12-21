@@ -1,7 +1,7 @@
 # Commercial Access Control & Low-Voltage Contractor Verification Checklist
 
 **Project / Lab:** `low-voltage-diagnostics-cabling-lab`  
-**Reference Schematic:** [01_access_control_door_wiring.png](../diagrams/01_access_control_door_wiring.png)  
+**Reference Schematics:** [01_access_control_door_wiring.png](../diagrams/01_access_control_door_wiring.png) | [02_t568b_pinout_reference.png](../diagrams/02_t568b_pinout_reference.png)  
 **Site / Door ID:** `_________________`  
 **Date:** `YYYY-MM-DD`  
 **Technician / Inspector:** `_________________`  
@@ -41,7 +41,7 @@
 | 3.1 | **Shielded Cable (`22/6`)** | Foil shield / drain wire grounded at the **panel end only** (prevents ground loops) | [ ] Pass / [ ] Fail | |
 | 3.2 | **Valid Credential Test** | Tapping valid badge unlocks door for set strike time and logs `Access Granted` | [ ] Pass / [ ] Fail | |
 | 3.3 | **Invalid Credential Test** | Tapping unauthorized badge keeps door locked and logs `Access Denied` | [ ] Pass / [ ] Fail | |
-| 3.4 | **MC-38 Door Contact (`22/2 NC`)** | Closed loop when door is shut; opens (`OL.`) immediately when door opens | [ ] Pass / [ ] Fail | |
+| 3.4 | **MC-38 Door Contact (`22/2 NC`)** | Closed loop when door is shut; opens (`OL`) immediately when door opens | [ ] Pass / [ ] Fail | |
 | 3.5 | **Door Forced Open (DFO) Test** | Opening door without valid badge or REX triggers panel DFO alert | [ ] Pass / [ ] Fail | |
 
 ---
@@ -50,14 +50,27 @@
 
 | # | Inspection Item | Expected Standard | Status | Notes |
 | :---: | :--- | :--- | :---: | :--- |
-| 4.1 | **T568B Pinout Consistency** | All Cat6 plugs and keystone jacks terminated cleanly to `T568B` | [ ] Pass / [ ] Fail | |
+| 4.1 | **T568B Pinout & Twist Limit** | All Cat6 plugs and keystone jacks terminated to `T568B`; wire twists kept within `0.5 in` (`13 mm`) of termination | [ ] Pass / [ ] Fail | |
 | 4.2 | **Cable Tester Continuity** | RJ45 tester confirms straight-through `1–8` continuity (no opens, shorts, or crossed pairs) | [ ] Pass / [ ] Fail | |
-| 4.3 | **Jacket & Bend Radius** | Outer jacket seated properly into RJ45 boot/keystone; no sharp kinks or crushed cable | [ ] Pass / [ ] Fail | |
-| 4.4 | **Firestop & Cleanliness** | Wall penetrations fire-stopped where required; mounting area clear of wire clippings | [ ] Pass / [ ] Fail | |
+| 4.3 | **Jacket & Bend Radius** | Outer jacket crimped inside RJ45 strain relief / keystone; no sharp kinks or crushed cable | [ ] Pass / [ ] Fail | |
+| 4.4 | **AC Separation & Firestop** | Low-voltage runs separated from high-voltage AC power; wall penetrations fire-stopped where required | [ ] Pass / [ ] Fail | |
 
 ---
 
-## 5. Deficiencies / Punch List
+## 5. Safety Precautions & Site Closeout Verification
+
+| # | Inspection Item | Expected Standard | Status | Notes |
+| :---: | :--- | :--- | :---: | :--- |
+| 5.1 | **Meter & Circuit Safety** | Circuits verified de-energized (`0V`) before continuity/resistance checks; DC polarity confirmed before powering loads | [ ] Pass / [ ] Fail | |
+| 5.2 | **PPE & Life-Safety Interlocks** | Safety glasses worn during conductor/tie trimming; `FACP` fire-drop interlock verified active (never left bypassed) | [ ] Pass / [ ] Fail | |
+| 5.3 | **Zero Copper Debris & Cleanup** | All copper clippings, stripped jackets, and packaging cleared from panel enclosures, racks, and work surfaces (prevents PCB shorts) | [ ] Pass / [ ] Fail | |
+| 5.4 | **Flush-Cut Cable Ties** | All zip ties cut flush with zero sharp tails (or dressed with Velcro) inside racks and enclosures | [ ] Pass / [ ] Fail | |
+| 5.5 | **Site Restoration & Tool Count** | Panel covers secured/locked, disturbed ceiling tiles reseated, and all meters and hand tools accounted for | [ ] Pass / [ ] Fail | |
+| 5.6 | **Final Operational Check** | Complete end-to-end door test passed prior to departure (valid badge grant, REX exit, door contact closed/open status) | [ ] Pass / [ ] Fail | |
+
+---
+
+## 6. Deficiencies / Punch List
 
 | Item # | Issue Observed | Required Corrective Action | Retest Status |
 | :---: | :--- | :--- | :---: |
@@ -66,9 +79,8 @@
 
 ---
 
-## 6. Final Sign-Off
+## 7. Final Sign-Off
 
 - **Overall Inspection Result:** `[ ] Approved`  `[ ] Conditional (Punch List Open)`  `[ ] Rejected`
 - **Inspector Signature / Initials:** `_________________`  **Date:** `YYYY-MM-DD`
 - **Contractor Representative:** `_________________`  **Date:** `YYYY-MM-DD`
-
