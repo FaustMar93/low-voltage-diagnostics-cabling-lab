@@ -2,7 +2,17 @@
 
 **Status:** Pending Bench Terminations  
 **Standard:** TIA-568B (Straight-Through)  
-**Equipment:** Cat6 UTP Cable, RJ45 Connectors, Cat6 Keystone Jack, RJ45 Crimp Tool, 110 Punch-Down Tool, RJ45 Cable Tester.
+**Equipment:** Cat6 UTP Cable (`26 AWG` Bare Copper), Cat6 Pass-Through RJ45 Connectors, Monoprice Cat6 Keystone Jack, AMPCOM AM-728 RJ45 Crimp Tool, AMPCOM 110 Punch-Down Tool, Rotary Cable Stripper, Flush Cutters, AMPCOM RJ45 Cable Tester.
+
+---
+
+## Bench Tools & Materials
+![Phase 3 Structured Cabling Tools and Materials](../photos/00_phase3_tools_and_materials.jpg)
+
+* **Crimper:** AMPCOM AM-728 Pass-Through RJ45 Crimping Tool
+* **Cable Tester:** AMPCOM Main/Remote RJ45/RJ11 Continuity Tester
+* **Punch-Down & Prep:** AMPCOM 110 Punch-Down Tool, Rotary Cable Stripper, Flush Cutters
+* **Hardware:** Cat6 UTP Cable (`26 AWG` Bare Copper), Cat6 Pass-Through RJ45 Plugs, Monoprice Cat6 110 Keystone Jack
 
 ---
 
@@ -18,7 +28,7 @@
 
 | Cable ID | Standard | Jacket Crimped in Strain Relief | Twists `≤ 0.5 in` | Tester Result (Pins 1–8) | Status | Photo Proof |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| `PATCH-01` | `T568B` | Pending | Pending | Pending | Pending | [Pending](../photos/06_cat6_t568b_crimp.jpg) |
+| `PATCH-01` | `T568B` | Pending | Pending | Pending | Pending | [Pending](../photos/12_cat6_t568b_crimp.jpg) |
 
 ---
 
@@ -26,11 +36,10 @@
 
 | Jack ID | Standard | Pairs Seated Cleanly (No Nicked Copper) | Excess Conductors Trimmed Flush | Tester Result (Pins 1–8) | Status | Photo Proof |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| `JACK-01` | `T568B` | Pending | Pending | Pending | Pending | [Pending](../photos/07_cat6_keystone_punchdown.jpg) |
+| `JACK-01` | `T568B` | Pending | Pending | Pending | Pending | [Pending](../photos/13_cat6_keystone_punchdown.jpg) |
 
 ---
 
 ## 3. Cable Tester Pass / Fail Verification
 - **Pass Criteria:** Tester LEDs illuminate sequentially `1` through `8` on both main and remote units with no opens, shorts, reversed pairs, or split pairs.
-- **Verification Photo:** [Pending](../photos/08_rj45_tester_pass.jpg)
-
+- **Verification Photo:** [Pending](../photos/14_rj45_tester_pass.jpg)
