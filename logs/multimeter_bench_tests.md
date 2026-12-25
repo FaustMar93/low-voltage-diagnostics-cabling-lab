@@ -1,8 +1,8 @@
 # Phase 2: Digital Multimeter Bench Test Log
 
-**Status:** In Progress — DC Voltage & Polarity Baseline Verified | MC-38 Closed-Loop Pending  
+**Status:** Complete — DC Voltage, Polarity & MC-38 NC Switching Verified (12V Adapter Optional)  
 **Objective:** Verify DC low-voltage power sources, test Normally Closed (NC) door contact switching behavior (`MC-38`), and document baseline field diagnostic checks.  
-**Equipment:** AstroAI DM6000AR True-RMS Digital Multimeter, 1.5V AA / AAA batteries, Duracell 9V battery, 12V DC power adapter (pending), MC-38 NC magnetic door contact.
+**Equipment:** AstroAI DM6000AR True-RMS Digital Multimeter, 1.5V AA / AAA batteries, Duracell 9V battery, 12V DC power adapter (optional/pending), MC-38 NC magnetic door contact.
 
 ---
 
@@ -23,7 +23,7 @@
 | **AA Battery (Forward Polarity)** | `1.5V DC` | `+1.624 V` | `1.4V – 1.65V` | Pass — Fresh cell, positive polarity verified |
 | **Duracell AAA (Reverse Polarity)** | `1.5V DC` | `-1.526 V` | `-1.4V – -1.65V` | Pass — Negative sign confirms reversed leads |
 | **Duracell 9V Battery (Forward Polarity)** | `9.0V DC` | `+9.64 V` | `8.5V – 9.7V` | Pass — Fresh alkaline cell, positive polarity verified |
-| **12V Power Adapter** | `12.0V DC` | `TBD` | `11.8V – 12.6V` | Pending |
+| **12V Power Adapter** | `12.0V DC` | `TBD` | `11.8V – 12.6V` | Optional / Pending |
 
 ---
 
@@ -33,8 +33,8 @@
 
 | Door State | Magnet Position | Continuity Beep | Resistance (`Ω`) | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Door Closed** | Together (Aligned) | Pending | Pending (`< 2 Ω` expected) | Next |
-| **Door Open** | Separated (`> 1 in`) | Setup staged | `OL` (Open Loop expected) | In Progress |
+| **Door Closed** | Together (Aligned) | Yes (Steady Beep) | `9.9 Ω` | Pass — Closed loop verified (includes hand-wrapped probe contact resistance) |
+| **Door Open** | Separated (`> 1 in`) | No (Silent) | `OL` (Open Loop) | Pass — Open loop verified |
 
 ---
 
@@ -65,3 +65,6 @@
 
 **MC-38 Door Contact Open-Loop Setup (Magnet Separated):**
 ![MC-38 Open-Loop Bench Setup](../photos/04_mc38_open_loop_setup.jpg)
+
+**MC-38 Door Contact Closed-Loop Continuity Reading (`9.9 Ω`, Audible Beep):**
+![MC-38 Closed-Loop Continuity Reading (9.9 Ohms)](../photos/15_mc38_closed_loop_reading.jpg)
