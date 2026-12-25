@@ -2,7 +2,7 @@
 
 **Status:** In Progress — DC Voltage & Polarity Baseline Verified | MC-38 Closed-Loop Pending  
 **Objective:** Verify DC low-voltage power sources, test Normally Closed (NC) door contact switching behavior (`MC-38`), and document baseline field diagnostic checks.  
-**Equipment:** AstroAI DM6000AR True-RMS Digital Multimeter, 1.5V AA / AAA batteries, 9V battery (pending), 12V DC power adapter (pending), MC-38 NC magnetic door contact.
+**Equipment:** AstroAI DM6000AR True-RMS Digital Multimeter, 1.5V AA / AAA batteries, Duracell 9V battery, 12V DC power adapter (pending), MC-38 NC magnetic door contact.
 
 ---
 
@@ -22,7 +22,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **AA Battery (Forward Polarity)** | `1.5V DC` | `+1.624 V` | `1.4V – 1.65V` | Pass — Fresh cell, positive polarity verified |
 | **Duracell AAA (Reverse Polarity)** | `1.5V DC` | `-1.526 V` | `-1.4V – -1.65V` | Pass — Negative sign confirms reversed leads |
-| **9V Battery** | `9.0V DC` | `TBD` | `8.5V – 9.6V` | Pending |
+| **Duracell 9V Battery (Forward Polarity)** | `9.0V DC` | `+9.64 V` | `8.5V – 9.7V` | Pass — Fresh alkaline cell, positive polarity verified |
 | **12V Power Adapter** | `12.0V DC` | `TBD` | `11.8V – 12.6V` | Pending |
 
 ---
@@ -53,6 +53,15 @@
 
 **Duracell AAA Reverse Polarity Reading (`-1.526 V DC`):**
 ![AAA Reverse Polarity Reading (-1.526 V)](../photos/11_dc_aaa_reverse_reading.jpg)
+
+**Duracell 9V Battery Test Bench Setup (Leads in `COM` / `INPUT`):**
+![Duracell 9V Battery Test Bench Setup](../photos/12_dc_9v_bench_setup.jpg)
+
+**Duracell 9V Forward Polarity Probe Placement (Red `+`, Black `-`):**
+![Duracell 9V Forward Polarity Probe Placement](../photos/13_dc_9v_forward_probes.jpg)
+
+**Duracell 9V Forward Polarity Reading (`+9.64 V DC`):**
+![Duracell 9V Forward Polarity Reading (+9.64 V)](../photos/14_dc_9v_forward_reading.jpg)
 
 **MC-38 Door Contact Open-Loop Setup (Magnet Separated):**
 ![MC-38 Open-Loop Bench Setup](../photos/04_mc38_open_loop_setup.jpg)
