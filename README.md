@@ -41,19 +41,23 @@ Baseline DC voltage, polarity verification, and hardware staging completed using
 | MC-38 Door Contact (Open Loop) | Continuity / Ω | Setup staged (magnet separated) | In Progress |
 | MC-38 Door Contact (Closed Loop) | Continuity ()))) | Magnet-aligned audible continuity check | Next |
 
-<!-- PASTE YOUR EXISTING MULTIMETER / MC-38 PHOTO LINKS FROM THE OLD README HERE -->
+![AA Forward Polarity Reading (+1.624 V)](photos/07_dc_aa_forward_reading.jpg)
+
+![AAA Reverse Polarity Reading (-1.526 V)](photos/11_dc_aaa_reverse_reading.jpg)
+
+![MC-38 Open-Loop Bench Setup](photos/04_mc38_open_loop_setup.jpg)
 
 ### Phase 3 Progress: `PATCH-01` — Cat6 T568B Cable Prep (In Progress)
 
 Single-end custom re-termination of a ~2 ft Cat6 UTP practice lead (retaining one factory-terminated T568B plug for single-variable fault isolation during continuity testing). Detailed steps tracked in `logs/cat6_termination_log.md`.
 
-* **Bench Staging:** Verified AMPCOM crimper, tester, rotary stripper, flush cutters, RJ45 pass-through plugs, boots, and Cat6 stock before cutting.
+* **Bench Staging:** Verified AMPCOM crimper, tester, rotary stripper, flush cutters, RJ45 pass-through plugs, boots, and Cat6 stock before cutting.  
   ![PATCH-01 Bench Setup](photos/01-bench-setup.jpg)
-* **Cable Cut:** Separated a ~2 ft practice section with the crimper's flat cutting blade while keeping one known-good factory plug intact.
+* **Cable Cut:** Separated a ~2 ft practice section with the crimper's flat cutting blade while keeping one known-good factory plug intact.  
   ![PATCH-01 Cable Cut](photos/02-cable-cut.jpg)
-* **Outer Jacket Strip:** Removed ~1.5 in of PVC jacket with the rotary stripper; inspected all four twisted pairs with zero insulation nicks.
+* **Outer Jacket Strip:** Removed ~1.5 in of PVC jacket with the rotary stripper; inspected all four twisted pairs with zero insulation nicks.  
   ![PATCH-01 Jacket Strip](photos/03-jacket-strip.jpg)
-* **Pair Separation & Spline Exposure:** Fanned out all four pairs to isolate the white plastic center spline ahead of flush-trimming, T568B alignment, crimping, and 1–8 tester verification.
+* **Pair Separation & Spline Exposure:** Fanned out all four pairs to isolate the white plastic center spline ahead of flush-trimming, T568B alignment, crimping, and 1–8 tester verification.  
   ![PATCH-01 Spline Exposed](photos/04-spline-exposed.jpg)
 
 ---
