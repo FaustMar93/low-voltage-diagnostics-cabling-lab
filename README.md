@@ -1,6 +1,6 @@
 # Low-Voltage Diagnostics & Structured Cabling Lab
 
-**Status:** In Progress — Phase 1 Complete | Phase 2 Active | Phase 3 Staged  
+**Status:** In Progress — Phase 1 Complete | Phase 2 Active | Phase 3 Active  
 **Focus:** Electronic testing equipment, structured cabling (Cat6 / T568B), access control schematics, safety compliance, and field verification for commercial physical security systems.
 
 ## Objective
@@ -32,19 +32,29 @@ Straight-through TIA-568B RJ45 pinout reference and field termination standards 
 
 ## Bench Verification Snapshots (In Progress)
 
-Baseline DC voltage, polarity verification, and hardware staging completed using an **AstroAI DM6000AR** True-RMS digital multimeter and **AMPCOM** structured cabling toolkit:
+Baseline DC voltage, polarity verification, and hardware staging completed using an AstroAI DM6000AR True-RMS digital multimeter and AMPCOM structured cabling toolkit:
 
 | Check | Meter Mode | Recorded Result | Status |
 | :--- | :--- | :--- | :--- |
-| **AA Battery (Forward Polarity)** | DC Volts (`V⎓`) | `+1.624 V` | Verified |
-| **Duracell AAA (Reverse Polarity)** | DC Volts (`V⎓`) | `-1.526 V` | Verified |
-| **MC-38 Door Contact (Open Loop)** | Continuity / `Ω` | Setup staged (magnet separated) | In Progress |
-| **MC-38 Door Contact (Closed Loop)** | Continuity (`)))`) | Magnet-aligned audible continuity check | Next |
+| AA Battery (Forward Polarity) | DC Volts (V⎓) | +1.624 V | Verified |
+| Duracell AAA (Reverse Polarity) | DC Volts (V⎓) | -1.526 V | Verified |
+| MC-38 Door Contact (Open Loop) | Continuity / Ω | Setup staged (magnet separated) | In Progress |
+| MC-38 Door Contact (Closed Loop) | Continuity ()))) | Magnet-aligned audible continuity check | Next |
 
-![AA Forward Polarity Reading (+1.624 V)](photos/07_dc_aa_forward_reading.jpg)
-![AAA Reverse Polarity Reading (-1.526 V)](photos/11_dc_aaa_reverse_reading.jpg)
-![MC-38 Open-Loop Bench Setup](photos/04_mc38_open_loop_setup.jpg)
-![Phase 3 Structured Cabling Tools and Materials](photos/00_phase3_tools_and_materials.jpg)
+<!-- PASTE YOUR EXISTING MULTIMETER / MC-38 PHOTO LINKS FROM THE OLD README HERE -->
+
+### Phase 3 Progress: `PATCH-01` — Cat6 T568B Cable Prep (In Progress)
+
+Single-end custom re-termination of a ~2 ft Cat6 UTP practice lead (retaining one factory-terminated T568B plug for single-variable fault isolation during continuity testing). Detailed steps tracked in `logs/cat6_termination_log.md`.
+
+* **Bench Staging:** Verified AMPCOM crimper, tester, rotary stripper, flush cutters, RJ45 pass-through plugs, boots, and Cat6 stock before cutting.
+  ![PATCH-01 Bench Setup](photos/01-bench-setup.jpg)
+* **Cable Cut:** Separated a ~2 ft practice section with the crimper's flat cutting blade while keeping one known-good factory plug intact.
+  ![PATCH-01 Cable Cut](photos/02-cable-cut.jpg)
+* **Outer Jacket Strip:** Removed ~1.5 in of PVC jacket with the rotary stripper; inspected all four twisted pairs with zero insulation nicks.
+  ![PATCH-01 Jacket Strip](photos/03-jacket-strip.jpg)
+* **Pair Separation & Spline Exposure:** Fanned out all four pairs to isolate the white plastic center spline ahead of flush-trimming, T568B alignment, crimping, and 1–8 tester verification.
+  ![PATCH-01 Spline Exposed](photos/04-spline-exposed.jpg)
 
 ---
 
@@ -57,14 +67,14 @@ Baseline DC voltage, polarity verification, and hardware staging completed using
 - [x] Publish Contractor Verification Checklist (electrical safety & site closeout) and Low-Voltage & Cabling Diagnostics Reference
 
 ### Phase 2: Digital Multimeter Diagnostics (In Progress)
-- [ ] Measure and log DC voltage & polarity readings (`1.5V` AA/AAA complete; `9V` and `12V` pending) in [multimeter_bench_tests.md](logs/multimeter_bench_tests.md)
+- [ ] Measure and log DC voltage & polarity readings (1.5V AA/AAA complete; 9V and 12V pending) in `logs/multimeter_bench_tests.md`
 - [ ] Perform de-energized resistance and audible continuity tests on cables, switches, and MC-38 door contact (open-loop staged; closed-loop pending)
 - [ ] Document voltage-drop and dead-device troubleshooting steps with verification photos
 
-### Phase 3: Structured Cabling & Termination (Staged)
-- [ ] Terminate a Cat6 patch cable using the T568B wiring standard in [cat6_termination_log.md](logs/cat6_termination_log.md)
+### Phase 3: Structured Cabling & Termination (In Progress)
+- [ ] Terminate a Cat6 patch cable using the T568B wiring standard in `logs/cat6_termination_log.md` *(Phase 1 cable prep complete; RJ45 crimp & continuity test pending)*
 - [ ] Punch down a Cat6 keystone wall jack using a 110 punch-down tool
-- [ ] Verify pin-to-pin (`1–8`) continuity using an RJ45 cable tester and log pass/fail results
+- [ ] Verify pin-to-pin (1–8) continuity using an RJ45 cable tester and log pass/fail results
 
 ---
 
@@ -72,10 +82,10 @@ Baseline DC voltage, polarity verification, and hardware staging completed using
 
 | Category | Equipment |
 | :--- | :--- |
-| **Electronic Testing** | AstroAI DM6000AR True-RMS Digital Multimeter (DC Voltage, Resistance, Continuity), MC-38 NC Magnetic Door Contact, 1.5V / 9V / 12V DC Test Sources |
-| **Cabling & Termination** | AMPCOM RJ45 Pass-Through Crimp Tool, 110 Punch-Down Tool, Cable Stripper, AMPCOM RJ45/RJ11 Cable Tester |
-| **Consumables & Safety** | Cat6 Cable, RJ45 Connectors, Cat6 Keystone Jack, Flush Cutters, Safety Glasses |
-| **Documentation** | draw.io (Schematics), Markdown Test Logs & Checklists |
+| Electronic Testing | AstroAI DM6000AR True-RMS Digital Multimeter (DC Voltage, Resistance, Continuity), MC-38 NC Magnetic Door Contact, 1.5V / 9V / 12V DC Test Sources |
+| Cabling & Termination | AMPCOM RJ45 Pass-Through Crimp Tool, 110 Punch-Down Tool, Cable Stripper, AMPCOM RJ45/RJ11 Cable Tester |
+| Consumables & Safety | Cat6 Cable, RJ45 Connectors, Cat6 Keystone Jack, Flush Cutters, Safety Glasses |
+| Documentation | draw.io (Schematics), Markdown Test Logs & Checklists |
 
 ---
 
@@ -84,6 +94,6 @@ Baseline DC voltage, polarity verification, and hardware staging completed using
 * `diagrams/` — Access control schematic (`01_access_control_door_wiring.png`) and T568B pinout reference (`02_t568b_pinout_reference.png`)
 * `docs/` — Low-Voltage & Cabling Diagnostics Reference (symptom, root cause, and isolation matrix)
 * `logs/` — Contractor Verification Checklist, Digital Multimeter Bench Test Log (`multimeter_bench_tests.md`), and Cat6 Termination Log (`cat6_termination_log.md`)
-* `photos/` — Bench verification photos of multimeter readings, MC-38 sensor setup, and Phase 3 cabling tools
+* `photos/` — Bench verification photos of multimeter readings, MC-38 sensor setup, Phase 3 cabling tools, and `PATCH-01` cable prep
 
 *Repository is actively updated as each phase is completed.*
