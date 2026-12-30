@@ -52,13 +52,13 @@ Baseline DC voltage, polarity verification, and hardware staging completed using
 Single-end custom re-termination of a ~2 ft Cat6 UTP practice lead (retaining one factory-terminated T568B plug for single-variable fault isolation during continuity testing). Detailed steps tracked in `logs/cat6_termination_log.md`.
 
 * **Bench Staging:** Verified AMPCOM crimper, tester, rotary stripper, flush cutters, RJ45 pass-through plugs, boots, and Cat6 stock before cutting.  
-  ![PATCH-01 Bench Setup](photos/01-bench-setup.jpg)
+  ![PATCH-01 Bench Setup](photos/%E2%80%8B01-bench-setup.jpg)
 * **Cable Cut:** Separated a ~2 ft practice section with the crimper's flat cutting blade while keeping one known-good factory plug intact.  
-  ![PATCH-01 Cable Cut](photos/02-cable-cut.jpg)
+  ![PATCH-01 Cable Cut](photos/%E2%80%8B02-cable-cut.jpg)
 * **Outer Jacket Strip:** Removed ~1.5 in of PVC jacket with the rotary stripper; inspected all four twisted pairs with zero insulation nicks.  
-  ![PATCH-01 Jacket Strip](photos/03-jacket-strip.jpg)
+  ![PATCH-01 Jacket Strip](photos/%E2%80%8B03-jacket-strip.jpg)
 * **Pair Separation & Spline Exposure:** Fanned out all four pairs to isolate the white plastic center spline ahead of flush-trimming, T568B alignment, crimping, and 1–8 tester verification.  
-  ![PATCH-01 Spline Exposed](photos/04-spline-exposed.jpg)
+  ![PATCH-01 Spline Exposed](photos/%E2%80%8B04-spline-exposed.jpg)
 
 ---
 
